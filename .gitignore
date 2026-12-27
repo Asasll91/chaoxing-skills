@@ -1,0 +1,34 @@
+# Local browser profiles & automation state
+chrome-profile/
+.cxbot/
+*.cookies.json
+
+# Secrets & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary screenshots & dumps
+*.png
+*.jpg
+*.jpeg
+*.webp
+all.json
+answers.json
+plan.json
+filllog.json
+verify.json
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
