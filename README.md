@@ -1,4 +1,6 @@
-# Chaoxing Skills · 超星学习通 AI Agent 技能包
+# 大学牲全自动学习通
+
+> **Chaoxing Skills** · 超星学习通（`i.chaoxing.com`）AI Agent 自动化技能包
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Skills: 3](https://img.shields.io/badge/Skills-3-success.svg)
